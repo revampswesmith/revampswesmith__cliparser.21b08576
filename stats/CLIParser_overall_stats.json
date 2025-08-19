@@ -1,0 +1,15 @@
+{
+    "benchmark": "CLIParser",
+    "passed_tests": [
+        "testConstructor",
+        "testAddCommand1",
+        "testHasHelpArgs1",
+        "testGetHelpArgs1",
+        "testUpdateOption1",
+        "testUpdateOption"
+    ],
+    "total_tests": 6,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/CLIParser/build/libs/CLIParser-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/CLIParser/stats",
+    "failed": []
+}
